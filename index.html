@@ -1,0 +1,627 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Parut Kelapa A Mumuh | Pasar Tanjungsari</title>
+  <meta name="description" content="Parut Kelapa A Mumuh menyediakan kelapa parut, santan kelapa, kelapa tua, dan batok kelapa. Pesan sesuai kebutuhan melalui WhatsApp.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --green: #24543b;
+      --dark: #163c2a;
+      --cream: #f6f0df;
+      --brown: #98633c;
+      --beige: #e5d5b5;
+      --white: #ffffff;
+      --text: #354239;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: var(--cream);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    a { text-decoration: none; }
+
+    .container {
+      width: min(1120px, 90%);
+      margin: auto;
+    }
+
+    /* NAVBAR */
+    header {
+      background: var(--green);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 3px 15px #00000015;
+    }
+
+    nav {
+      min-height: 76px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .logo {
+      color: white;
+      font-size: 21px;
+      font-weight: 700;
+    }
+
+    .logo span { color: var(--beige); }
+
+    .nav-links {
+      display: flex;
+      gap: 25px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: white;
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .nav-links a:hover { color: var(--beige); }
+
+    /* HERO */
+    .hero {
+      background: var(--green);
+      color: white;
+      padding: 75px 0 85px;
+      overflow: hidden;
+    }
+
+    .hero-content {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      gap: 50px;
+    }
+
+    .tagline {
+      color: var(--beige);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    .hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(38px, 5vw, 59px);
+      line-height: 1.15;
+      margin: 18px 0;
+    }
+
+    .hero h1 span { color: var(--beige); }
+
+    .hero p {
+      color: #e4eee5;
+      max-width: 480px;
+      margin-bottom: 28px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 13px 25px;
+      border-radius: 30px;
+      background: var(--beige);
+      color: var(--dark);
+      font-weight: 700;
+      transition: .3s;
+    }
+
+    .btn:hover {
+      transform: translateY(-3px);
+      background: white;
+    }
+
+    .hero-image img {
+      width: 100%;
+      height: 420px;
+      object-fit: cover;
+      border-radius: 25px 100px 25px 25px;
+      border: 7px solid #ffffff25;
+    }
+
+    /* SECTION */
+    section { padding: 75px 0; }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .section-title small {
+      color: var(--brown);
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    .section-title h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 36px;
+      color: var(--green);
+      margin-top: 8px;
+    }
+
+    .section-title p {
+      color: #737b70;
+      margin-top: 8px;
+    }
+
+    /* ABOUT */
+    .about-content {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 45px;
+      align-items: center;
+    }
+
+    .about-image img {
+      width: 100%;
+      height: 350px;
+      object-fit: cover;
+      border-radius: 22px;
+    }
+
+    .about-text h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 34px;
+      color: var(--green);
+      margin-bottom: 15px;
+    }
+
+    .about-text p {
+      color: #68746a;
+      margin-bottom: 15px;
+    }
+
+    .points {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 20px;
+    }
+
+    .point {
+      background: #e3e9d9;
+      color: var(--green);
+      padding: 8px 14px;
+      border-radius: 30px;
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    /* MENU */
+    .menu-section { background: #eee9d9; }
+
+    .menu-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 22px;
+    }
+
+    .menu-card {
+      background: white;
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: 0 5px 20px #173d2510;
+      transition: .3s;
+    }
+
+    .menu-card:hover {
+      transform: translateY(-7px);
+      box-shadow: 0 12px 25px #173d2520;
+    }
+
+    .menu-card img {
+      width: 100%;
+      height: 190px;
+      object-fit: cover;
+    }
+
+    .menu-info { padding: 18px; }
+
+    .menu-info h3 {
+      color: var(--green);
+      font-size: 18px;
+      margin-bottom: 6px;
+    }
+
+    .menu-info p {
+      color: #7a847b;
+      font-size: 13px;
+      min-height: 48px;
+    }
+
+    .price {
+      color: var(--brown);
+      font-weight: 700;
+      font-size: 16px;
+      margin: 12px 0;
+    }
+
+    .order-small {
+      display: block;
+      text-align: center;
+      background: var(--green);
+      color: white;
+      padding: 10px;
+      border-radius: 25px;
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .order-small:hover {
+      background: var(--brown);
+    }
+
+    /* INFORMATION */
+    .info-box {
+      background: var(--green);
+      color: white;
+      padding: 55px 25px;
+      border-radius: 25px;
+      text-align: center;
+    }
+
+    .info-box h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 34px;
+      margin-bottom: 12px;
+    }
+
+    .info-box p {
+      color: #e4eee5;
+      margin-bottom: 22px;
+    }
+
+    /* CONTACT */
+    .contact-content {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 25px;
+    }
+
+    .contact-card {
+      background: white;
+      border-radius: 18px;
+      padding: 28px;
+      box-shadow: 0 5px 20px #173d2510;
+    }
+
+    .contact-card h3 {
+      color: var(--green);
+      margin-bottom: 15px;
+    }
+
+    .contact-card p {
+      margin-bottom: 12px;
+      color: #647064;
+    }
+
+    .contact-card strong { color: var(--green); }
+
+    /* FOOTER */
+    footer {
+      background: var(--dark);
+      color: white;
+      text-align: center;
+      padding: 28px 15px;
+      font-size: 13px;
+    }
+
+    footer span { color: var(--beige); }
+
+    .wa-float {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      background: #20c767;
+      color: white;
+      padding: 14px 20px;
+      border-radius: 40px;
+      font-weight: 700;
+      box-shadow: 0 5px 20px #0003;
+      z-index: 99;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 850px) {
+      .menu-grid { grid-template-columns: repeat(2, 1fr); }
+
+      .hero-content,
+      .about-content,
+      .contact-content {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-image { max-width: 550px; margin: auto; }
+    }
+
+    @media (max-width: 550px) {
+      .nav-links { gap: 11px; }
+      .nav-links a { font-size: 11px; }
+      .logo { font-size: 15px; }
+      .hero { padding: 55px 0; }
+      .hero-image img { height: 300px; }
+      .menu-grid { gap: 12px; }
+      .menu-card img { height: 135px; }
+      .menu-info { padding: 12px; }
+      .menu-info h3 { font-size: 15px; }
+      .menu-info p { font-size: 11px; }
+      .section-title h2 { font-size: 29px; }
+      .about-text h2 { font-size: 29px; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <header>
+    <div class="container">
+      <nav>
+        <a href="#home" class="logo">PARUT KELAPA <span>A MUMUH</span></a>
+
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">Profil</a></li>
+          <li><a href="#menu">Produk</a></li>
+          <li><a href="#contact">Kontak</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="container hero-content">
+      <div>
+        <div class="tagline">Olahan Kelapa untuk Kebutuhan Anda</div>
+
+        <h1>
+          Aneka Produk Kelapa
+          <span>Segar dan Berkualitas</span>
+        </h1>
+
+        <p>
+          Parut Kelapa A Mumuh menyediakan berbagai kebutuhan
+          kelapa, mulai dari kelapa parut, santan kelapa,
+          kelapa tua, hingga batok kelapa.
+        </p>
+
+        <a href="#menu" class="btn">Lihat Produk Kami</a>
+      </div>
+
+      <div class="hero-image">
+        <img
+          src="https://images.unsplash.com/photo-1599940824399-b87987ceb72a?auto=format&fit=crop&w=1000&q=85"
+          alt="Buah kelapa segar">
+      </div>
+    </div>
+  </section>
+
+  <!-- PROFIL USAHA -->
+  <section id="about">
+    <div class="container about-content">
+      <div class="about-image">
+        <img
+          src="https://images.unsplash.com/photo-1550828484-9c4b4b7a0a3c?auto=format&fit=crop&w=1000&q=85"
+          alt="Kelapa dan hasil olahan kelapa">
+      </div>
+
+      <div class="about-text">
+        <div class="tagline">Tentang Kami</div>
+
+        <h2>Parut Kelapa A Mumuh</h2>
+
+        <p>
+          Parut Kelapa A Mumuh merupakan usaha yang menyediakan
+          berbagai produk berbahan dasar kelapa untuk memenuhi
+          kebutuhan rumah tangga maupun kebutuhan usaha.
+        </p>
+
+        <p>
+          Tersedia kelapa parut, santan kelapa, kelapa tua,
+          dan batok kelapa. Pelanggan dapat menyesuaikan
+          pesanan berdasarkan jumlah dan kebutuhan.
+        </p>
+
+        <div class="points">
+          <span class="point">Beragam Produk Kelapa</span>
+          <span class="point">Pesanan Fleksibel</span>
+          <span class="point">Harga Sesuai Pesanan</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUK -->
+  <section class="menu-section" id="menu">
+    <div class="container">
+
+      <div class="section-title">
+        <small>Produk Kami</small>
+        <h2>Pilihan Produk Kelapa</h2>
+        <p>Pilih produk sesuai kebutuhan Anda.</p>
+      </div>
+
+      <div class="menu-grid">
+
+        <div class="menu-card">
+          <img
+            src="https://images.unsplash.com/photo-1599940824399-b87987ceb72a?auto=format&fit=crop&w=600&q=85"
+            alt="Kelapa parut">
+          <div class="menu-info">
+            <h3>Kelapa Parut</h3>
+            <p>Kelapa yang telah diparut untuk berbagai kebutuhan masakan.</p>
+            <div class="price">Harga sesuai pesanan</div>
+            <a class="order-small"
+              href="https://wa.me/6282320419394?text=Halo%20A%20Mumuh%2C%20saya%20ingin%20memesan%20kelapa%20parut.">
+              Pesan Sekarang
+            </a>
+          </div>
+        </div>
+
+        <div class="menu-card">
+          <img
+            src="https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=600&q=85"
+            alt="Santan kelapa">
+          <div class="menu-info">
+            <h3>Santan Kelapa</h3>
+            <p>Santan kelapa untuk kebutuhan memasak dan olahan makanan.</p>
+            <div class="price">Harga sesuai pesanan</div>
+            <a class="order-small"
+              href="https://wa.me/6282320419394?text=Halo%20A%20Mumuh%2C%20saya%20ingin%20memesan%20santan%20kelapa.">
+              Pesan Sekarang
+            </a>
+          </div>
+        </div>
+
+        <div class="menu-card">
+          <img
+            src="https://images.unsplash.com/photo-1550828484-9c4b4b7a0a3c?auto=format&fit=crop&w=600&q=85"
+            alt="Kelapa tua">
+          <div class="menu-info">
+            <h3>Kelapa Tua</h3>
+            <p>Kelapa tua untuk kebutuhan dapur dan berbagai olahan.</p>
+            <div class="price">Harga sesuai pesanan</div>
+            <a class="order-small"
+              href="https://wa.me/6282320419394?text=Halo%20A%20Mumuh%2C%20saya%20ingin%20memesan%20kelapa%20tua.">
+              Pesan Sekarang
+            </a>
+          </div>
+        </div>
+
+        <div class="menu-card">
+          <img
+            src="https://images.unsplash.com/photo-1599940824399-b87987ceb72a?auto=format&fit=crop&w=600&q=85"
+            alt="Batok kelapa">
+          <div class="menu-info">
+            <h3>Batok Kelapa</h3>
+            <p>Batok kelapa untuk berbagai kebutuhan pemanfaatan.</p>
+            <div class="price">Harga sesuai pesanan</div>
+            <a class="order-small"
+              href="https://wa.me/6282320419394?text=Halo%20A%20Mumuh%2C%20saya%20ingin%20memesan%20batok%20kelapa.">
+              Pesan Sekarang
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- AJAKAN PEMESANAN -->
+  <section>
+    <div class="container">
+      <div class="info-box">
+        <h2>Butuh Produk Kelapa?</h2>
+        <p>
+          Hubungi Parut Kelapa A Mumuh untuk informasi harga
+          dan pemesanan sesuai kebutuhan Anda.
+        </p>
+
+        <a class="btn"
+          href="https://wa.me/6282320419394?text=Halo%20A%20Mumuh%2C%20saya%20ingin%20bertanya%20tentang%20produk%20kelapa.">
+          Hubungi WhatsApp
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- KONTAK -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-title">
+        <small>Hubungi Kami</small>
+        <h2>Informasi Pemesanan</h2>
+        <p>Kami siap membantu memenuhi kebutuhan produk kelapa Anda.</p>
+      </div>
+
+      <div class="contact-content">
+
+        <div class="contact-card">
+          <h3>Informasi Usaha</h3>
+
+          <p>
+            <strong>Nama Usaha:</strong><br>
+            Parut Kelapa A Mumuh
+          </p>
+
+          <p>
+            <strong>Alamat:</strong><br>
+            Pasar Tanjungsari
+          </p>
+
+          <p>
+            <strong>WhatsApp:</strong><br>
+            082320419394
+          </p>
+
+          <a class="btn"
+            href="https://wa.me/6282320419394"
+            target="_blank">
+            Chat WhatsApp
+          </a>
+        </div>
+
+        <div class="contact-card">
+          <h3>Lokasi Usaha</h3>
+
+          <p>
+            Kunjungi Parut Kelapa A Mumuh di kawasan
+            Pasar Tanjungsari.
+          </p>
+
+          <a class="btn"
+            href="https://www.google.com/maps/search/?api=1&query=Pasar+Tanjungsari+Sumedang"
+            target="_blank">
+            Lihat Lokasi
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>
+      © 2026 <span>Parut Kelapa A Mumuh</span>.
+      Semua Hak Dilindungi.
+    </p>
+    <p>Produk Kelapa untuk Kebutuhan Anda.</p>
+  </footer>
+
+  <!-- WHATSAPP MELAYANG -->
+  <a class="wa-float"
+    href="https://wa.me/6282320419394?text=Halo%20A%20Mumuh%2C%20saya%20ingin%20bertanya%20tentang%20produk%20kelapa."
+    target="_blank">
+    WhatsApp
+  </a>
+
+</body>
+</html>
